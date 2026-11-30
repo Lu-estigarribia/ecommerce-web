@@ -1,0 +1,22 @@
+[
+    {
+       "id": "1",
+       "nombre": "Saga Empireo",
+       "precio": 10000,
+       "img": "img/sgaempireo.jpg"
+    },
+
+   {
+       "id": "2",
+       "nombre": "Saga Harry Potter",
+       "precio": 15000,
+       "img": "img/sagaharry.jpg"
+   },
+
+   {
+       "id": "3",
+       "nombre": "Saga Los juegos del hambre",
+       "precio": 20000,
+       "img": "img/sagajuegos.jpg"
+   }
+]

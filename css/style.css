@@ -22,7 +22,6 @@ main {
 
     padding-top: 30px;
     padding-bottom: 30px;
-   
 }
 
 header {
@@ -34,7 +33,7 @@ header {
     background-color: #FDDDD3;
 }
 
-.inicio{
+.inicio {
     text-align: center;
 }
 
@@ -57,61 +56,102 @@ header {
     color: #B27792;
 }
 
-.productos{
+.productos {
     display: flex;
     justify-content: center;
     gap: 10px;
 }
 
-.productos article{
+.productos article {
     width: 220px;
     border: 3px solid #B27792;
     border-radius: 10px;
     padding: 10px;
-
 }
 
-.productos img{
+.productos img {
     width: 200px;
     height: 220px;
     object-fit: contain;
 }
-.productos button{
+
+.productos button {
     width: 100%;
-    background-color:  #FDDDD3;
+    background-color: #FDDDD3;
     border: none;
     border-radius: 8px;
 }
 
-footer{
+footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-footer ul{
+footer ul {
     display: flex;
     list-style-type: none;
     gap: 10px;
 }
 
-footer img{
+footer img {
     width: 30px;
     height: 30px;
 }
 
-/*contacto*/
-.contacto{
+/* contacto */
+
+.contacto {
     text-align: center;
 }
 
-@media (max-width: 600px) {
-  header,
-  footer {
-    flex-direction: column;
-  }
+/* carrito */
 
-  .menu, .productos {
-    flex-direction: column;
-  }
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contenedor-tarjetas article {
+    width: 220px;
+    border: 3px solid #B27792;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.contenedor-tarjetas img {
+    width: 200px;
+    height: 220px;
+    object-fit: contain;
+}
+
+.contenedor-tarjetas button {
+    width: 100%;
+    background-color: #FDDDD3;
+    border: none;
+    border-radius: 8px;
+}
+
+#resumen-carrito {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#acciones-carrito {
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    header,
+    footer {
+        flex-direction: column;
+    }
+
+    .menu,
+    .productos,
+    .contenedor-tarjetas {
+        flex-direction: column;
+    }
 }

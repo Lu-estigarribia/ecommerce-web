@@ -1,0 +1,55 @@
+import{
+    obtenerCarrito
+}from "./storage.js";
+
+import{
+    actualizarContador
+}from "./ui.js";
+
+import{ 
+    agregarAlCarrito 
+} from "./funcionesCarrito.js";
+
+const renderizarProductos = () => {
+    const contenedor=document.getElementById("productos");
+
+    fetch("./data/productos.json")
+    .then((response)=> response.json())
+    .then((data)=>{
+        data.forEach((producto)=>{
+        const tarjeta = document.createElement("article");
+
+        const img = document.createElement("img");
+        img.src = `./${producto.img}`;
+        img.alt = producto.nombre;
+
+        const titulo = document.createElement("h3");
+        titulo.textContent = producto.nombre;
+
+        const precio = document.createElement("p");
+        precio.textContent = `$${producto.precio}`;
+
+        const boton = document.createElement("button");
+        boton.textContent = "Agregar al carrito";
+
+        boton.addEventListener("click", () => {
+          agregarAlCarrito(producto);
+        });
+
+        // Armar la estructura
+        tarjeta.appendChild(img);
+        tarjeta.appendChild(titulo);
+        tarjeta.appendChild(precio);
+        tarjeta.appendChild(boton);
+
+        contenedor.appendChild(tarjeta);
+      });
+    })
+    .catch((error) => console.log(error));
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+  const carrito = obtenerCarrito();
+  actualizarContador(carrito);
+  renderizarProductos();
+});
